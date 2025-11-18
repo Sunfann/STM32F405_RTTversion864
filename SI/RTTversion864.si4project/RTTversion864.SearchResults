@@ -1,0 +1,5 @@
+---- SysTick_Handler Matches (4 in 1 files) ----
+sys_tick.c (C:\Users\sfann\Desktop\新建文件夹\RTT\RTT\工程模板-新建RTT工程-STM32F405标准库-RTT version 864\SYSTEM\sys_tick) line 56 :   * @note   此函数必须被SysTick_Handler调用
+sys_tick.c (C:\Users\sfann\Desktop\新建文件夹\RTT\RTT\工程模板-新建RTT工程-STM32F405标准库-RTT version 864\SYSTEM\sys_tick) line 65 : // 注意：确保你的启动文件或中断向量表将SysTick_Handler指向了正确的处理函数。
+sys_tick.c (C:\Users\sfann\Desktop\新建文件夹\RTT\RTT\工程模板-新建RTT工程-STM32F405标准库-RTT version 864\SYSTEM\sys_tick) line 66 : // 在标准库的启动文件中，通常已定义SysTick_Handler为弱符号，你可以在任意文件中重写它。
+sys_tick.c (C:\Users\sfann\Desktop\新建文件夹\RTT\RTT\工程模板-新建RTT工程-STM32F405标准库-RTT version 864\SYSTEM\sys_tick) line 67 : void SysTick_Handler(void)

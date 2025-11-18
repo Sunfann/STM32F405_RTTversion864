@@ -1,0 +1,12 @@
+..\obj\main.o: main.c
+..\obj\main.o: ..\RTT_V864\INC\DEBUG_RTT.h
+..\obj\main.o: ..\RTT_V864\INC\SEGGER_RTT.h
+..\obj\main.o: ..\RTT_V864\INC\SEGGER_RTT_Conf.h
+..\obj\main.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+..\obj\main.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdarg.h
+..\obj\main.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+..\obj\main.o: system_stm32f4xx.h
+..\obj\main.o: ..\SYSTEM\sys_tick\sys_tick.h
+..\obj\main.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+..\obj\main.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+..\obj\main.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\math.h
